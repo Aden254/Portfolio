@@ -13,7 +13,7 @@ const FIELD = [
         title: 'Canandaigua Lake Environmental Monitoring',
         description: 'A water quality portal for the Canandaigua Lake Watershed Association. It brings Secchi depth, nutrient, harmful algal bloom, stream, and temperature records from 25+ sampling sites into one place, so researchers and residents can compare sites and seasons.',
         tech: ['R', 'Shiny', 'shinyapps.io', 'Longitudinal Data'],
-        external: 'https://flihws.shinyapps.io/CNtest261023/',
+        // external: 'https://flihws.shinyapps.io/CNtest261023/',
         insightsTitle: 'Methods',
         insights: [
             'Five data modules: Secchi depth, nutrients, HABs, streams, and temperature',

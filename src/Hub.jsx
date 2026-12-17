@@ -45,7 +45,7 @@ const SELECTED = [
         title: 'Canandaigua Lake Environmental Monitoring',
         body: 'A public water quality portal for 25+ sampling sites, built on proprietary monitoring data I manage.',
         tags: ['R', 'Shiny', 'Data Management'],
-        href: 'https://flihws.shinyapps.io/CNtest261023/',
+        // href: 'https://flihws.shinyapps.io/CNtest261023/',
     },
     {
         year: '2026', inProgress: true,
@@ -173,9 +173,8 @@ export default function Hub() {
                                         <p style={{ fontSize: '1rem', lineHeight: 1.75, color: 'var(--gray-light)', marginBottom: '0.75rem' }}>{p.body}</p>
                                         <p className="sans" style={{ fontSize: '0.72rem', letterSpacing: '0.06em', color: 'rgba(100,116,139,0.95)' }}>{p.tags.join(' · ')}</p>
                                     </div>
-                                    {p.to
-                                        ? <Link to={p.to} {...linkProps}>Open →</Link>
-                                        : <a href={p.href} target="_blank" rel="noopener noreferrer" {...linkProps}>View live →</a>}
+                                    {p.to && <Link to={p.to} {...linkProps}>Open →</Link>}
+                                    {p.href && <a href={p.href} target="_blank" rel="noopener noreferrer" {...linkProps}>View live →</a>}
                                 </li>
                             );
                         })}
